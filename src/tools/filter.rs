@@ -12,7 +12,7 @@ use pyo3::{Bound, IntoPyObject, PyAny, PyErr, Python};
 use pyo3::conversion::FromPyObjectOwned;
 use pyo3::exceptions::PyValueError;
 use pyo3::types::{PyAnyMethods, PyDict, PyModule};
-use tracing::{debug, error, trace};
+use tracing::{error, trace};
 use crate::tools;
 
 fn auto_array<'py, T>(val: Bound<'py, PyAny>) -> Result<C<T>, PyErr> where T:FromPyObjectOwned<'py>, T:Clone
